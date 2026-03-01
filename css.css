@@ -1,0 +1,55 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: silver;
+}
+
+header {
+    background-color: #333;
+    color: white;
+    padding: 40px 0;
+}
+
+section {
+    padding: 40px;
+}
+
+h2 {
+    color: #333;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    padding: 8px;
+}
+
+.project {
+    background-color: skyblue;
+    margin: 20px auto;
+    padding: 20px;
+    width: 60%;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    background-color: orange;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: darkorange;
+}
+
+footer {
+    background-color: #333;
+    color: white;
+    padding: 15px;
+}
